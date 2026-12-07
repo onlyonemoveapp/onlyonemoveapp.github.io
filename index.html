@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Move</title>
+<meta name="description" content="One Move is a puzzle game for iPhone. You get one swipe to sink the gold.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="icon" href="icon-180.png">
+<style>
+:root{color-scheme:light;--paper:#dde8e0;--ink:#13251f;--muted:#4d645b;--slab:#1d3730;--coral:#c9431f;--gold:#f0b429}
+*{box-sizing:border-box;margin:0}
+body{background:var(--paper);color:var(--ink);font-family:"Figtree",system-ui,sans-serif;font-size:17px;line-height:1.6}
+.wrap{max-width:720px;margin:0 auto;padding:28px 20px 64px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:40px}
+nav a.brand{display:flex;align-items:center;gap:10px;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+nav img{width:36px;height:36px;border-radius:9px}
+nav ul{display:flex;gap:20px;list-style:none;padding:0}
+a{color:var(--coral)}
+nav ul a{color:var(--ink);font-weight:600}
+h1{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(34px,7vw,52px);line-height:1.05;text-wrap:balance;margin-bottom:14px}
+h2{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:22px;margin:34px 0 8px}
+p,ul.body{margin-bottom:14px;max-width:62ch}
+ul.body{padding-left:22px}
+.lead{font-size:20px;color:var(--muted)}
+.hero{display:grid;grid-template-columns:1fr 240px;gap:32px;align-items:center}
+.hero img{width:100%;border-radius:22px;border:6px solid var(--slab);display:block}
+.note{background:var(--slab);color:var(--paper);border-radius:16px;padding:18px 20px;margin:26px 0}
+.note a{color:var(--gold)}
+footer{margin-top:48px;padding-top:18px;border-top:2px solid rgba(19,37,31,.15);color:var(--muted);font-size:15px}
+@media (max-width:600px){.hero{grid-template-columns:1fr}.hero img{max-width:260px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="brand" href="index.html"><img src="icon-180.png" alt="">One Move</a>
+<ul><li><a href="index.html#support">Support</a></li><li><a href="privacy.html">Privacy</a></li></ul></nav>
+<div class="hero">
+<div>
+<h1>You get one swipe. Sink the gold.</h1>
+<p class="lead">One Move is a puzzle game for iPhone. Flick a single block, watch the chain reaction, and drop the gold into the hole. Every puzzle has exactly one winning swipe.</p>
+</div>
+<img src="screenshot.jpg" alt="A One Move puzzle board with coral blocks, grey stones, white rails, a gold ball and a hole">
+</div>
+
+<h2>How it plays</h2>
+<ul class="body">
+<li>Swipe a coral block in any direction. It slides until it hits something.</li>
+<li>A block that gets hit takes over the movement.</li>
+<li>White rails turn a sliding block around a corner.</li>
+<li>Grey stones and the gold cannot be swiped, only pushed.</li>
+<li>If anything other than the gold falls in, the hole is plugged and the board resets.</li>
+</ul>
+
+<h2>What is in the game</h2>
+<ul class="body">
+<li>1,000 puzzles in 34 packs, from a gentle start to boards that take real thought.</li>
+<li>Three stars for solving on your first swipe.</li>
+<li>No timers, no lives, no energy bars.</li>
+<li>Works fully offline.</li>
+</ul>
+
+<h2 id="support">Support</h2>
+<p>If something is not working, or you have a question or a suggestion, email <a href="mailto:onlyonemoveapp@gmail.com">onlyonemoveapp@gmail.com</a>. Please include your iPhone model, your iOS version and the level number if the problem is with a puzzle.</p>
+
+<h2>Common questions</h2>
+<p><strong>I am stuck on a level.</strong> Tap Show hint. It highlights the block that makes the winning move, and you work out the direction. Using a hint caps that level at one star.</p>
+<p><strong>How do I turn the sound off?</strong> Tap Levels, then the Sound button at the bottom of the list.</p>
+<p><strong>Will I lose my progress?</strong> Progress is saved on your iPhone. It stays through updates, and is removed if you delete the app.</p>
+<p><strong>Why do I see ads?</strong> One Move is free and is paid for by an ad between some levels. Ads never appear during a puzzle, and none are shown before level 10.</p>
+
+<div class="note">How One Move handles your information is set out in the <a href="privacy.html">privacy policy</a>.</div>
+<footer>One Move is made by Luke French in Australia. Contact: <a href="mailto:onlyonemoveapp@gmail.com">onlyonemoveapp@gmail.com</a></footer>
+</div>
+</body>
+</html>
